@@ -1,0 +1,11 @@
+﻿*.pdsbak
+*.workspace
+*.log
+*.rar
+Audio Amplifier.pdf
+*.pptx
+*.docx
+*.doc
+~$*
+.DS_Store
+Thumbs.db
